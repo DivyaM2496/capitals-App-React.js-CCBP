@@ -1,0 +1,51 @@
+.container {
+  background-color: #93c5fd;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  width: 90%;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  padding-left: 10px;
+}
+.heading {
+  font-size: 18px;
+}
+.qstn-container {
+  display: flex;
+  align-items: center;
+ 
+
+}
+.para {
+  font-size: 12px;
+   padding-left:10px;
+}
+.dropbox {
+  width: 130px;
+  height: 20px;
+  border:1px solid #cbd2d9;
+}
+@media (min-width:768px){
+  .heading {
+  font-size: 38px;
+}
+.para {
+  font-size: 22px;
+}
+.card {
+  width:600px;
+  height: 300px;
+}
+.dropbox {
+  font-size: 22px;
+  width: 180px;
+   height: 30px;
+}
+}
